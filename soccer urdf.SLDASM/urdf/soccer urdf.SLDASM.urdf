@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="soccer urdf.SLDASM">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-9.36346198354698E-07 -0.00750000021664008 -0.0241225870755762"
+        rpy="0 0 0" />
+      <mass
+        value="2.75521208964772" />
+      <inertia
+        ixx="0.0397108097238004"
+        ixy="3.10015893796713E-11"
+        ixz="-7.11937190040579E-08"
+        iyy="0.0890208208493428"
+        iyz="-1.0318094397782E-10"
+        izz="0.0494133307222501" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://soccer urdf.SLDASM/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://soccer urdf.SLDASM/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="1">
+    <inertial>
+      <origin
+        xyz="0.187928888558991 -0.0395505611261641 0.185104018097359"
+        rpy="0 0 0" />
+      <mass
+        value="0.208129547871772" />
+      <inertia
+        ixx="7.59655238567481E-05"
+        ixy="6.13713318857682E-09"
+        ixz="2.23596604971654E-05"
+        iyy="5.36034464443978E-05"
+        iyz="-6.13726687156124E-09"
+        izz="7.59655237128845E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://soccer urdf.SLDASM/meshes/1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://soccer urdf.SLDASM/meshes/1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="1"
+    type="continuous">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="1" />
+    <axis
+      xyz="0.70711 0 0.70711" />
+  </joint>
+  <link
+    name="2">
+    <inertial>
+      <origin
+        xyz="-0.18509772669822 -0.039478827917638 0.187935179958234"
+        rpy="0 0 0" />
+      <mass
+        value="0.208129547871772" />
+      <inertia
+        ixx="7.59606094744949E-05"
+        ixy="1.11330807434106E-09"
+        ixz="-2.23645749213386E-05"
+        iyy="5.36132752920735E-05"
+        iyz="1.1133245357956E-09"
+        izz="7.59606092498438E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://soccer urdf.SLDASM/meshes/2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://soccer urdf.SLDASM/meshes/2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="2"
+    type="continuous">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="2" />
+    <axis
+      xyz="-0.70711 0 0.70711" />
+  </joint>
+  <link
+    name="3">
+    <inertial>
+      <origin
+        xyz="0.185115499120811 -0.03949959424068 -0.187917407535711"
+        rpy="0 0 0" />
+      <mass
+        value="0.208129547871772" />
+      <inertia
+        ixx="7.59648136132414E-05"
+        ixy="6.19452786960736E-09"
+        ixz="-2.23603707509611E-05"
+        iyy="5.36048669511918E-05"
+        iyz="6.19464001484144E-09"
+        izz="7.5964813452137E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://soccer urdf.SLDASM/meshes/3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://soccer urdf.SLDASM/meshes/3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="3"
+    type="continuous">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="3" />
+    <axis
+      xyz="0.70711 0 -0.70711" />
+  </joint>
+  <link
+    name="4">
+    <inertial>
+      <origin
+        xyz="-0.187968593807265 -0.0395052271372129 -0.18506431284918"
+        rpy="0 0 0" />
+      <mass
+        value="0.208129547871772" />
+      <inertia
+        ixx="7.59692737440389E-05"
+        ixy="6.91274971645933E-10"
+        ixz="2.23559105537719E-05"
+        iyy="5.35959465547853E-05"
+        iyz="-6.91437530584487E-10"
+        izz="7.59692737354318E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://soccer urdf.SLDASM/meshes/4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://soccer urdf.SLDASM/meshes/4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="4"
+    type="continuous">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="4" />
+    <axis
+      xyz="-0.707106781186545 0 -0.70710678118655" />
+  </joint>
+</robot>
